@@ -9,3 +9,7 @@ Let it run on Autopilot, or use Copilot and approve everything before it goes li
 **[Try it free for 3 days →](https://app.autoseopilot.com/signup)**
 
 [Website](https://autoseopilot.com) · [X](https://x.com/autoseopilot) · [LinkedIn](https://www.linkedin.com/company/autoseopilot) · [hey@autoseopilot.com](mailto:hey@autoseopilot.com)
+
+---
+
+Need something to ship and keep working? Talk to the [Ideaplexa](https://ideaplexa.com) team.
