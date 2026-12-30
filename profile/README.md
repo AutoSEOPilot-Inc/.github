@@ -1,4 +1,4 @@
-<a href="https://autoseopilot.com"><img src="banner.png" alt="AutoSEOPilot: Get discovered by your next customers. Wherever they search or ask." width="100%"></a>
+<a href="https://autoseopilot.com"><img src="https://autoseopilot.com/og-image-v4.png" alt="AutoSEOPilot: Get discovered by your next customers. Wherever they search or ask." width="100%"></a>
 
 Your buyers search Google, ask ChatGPT and read what people say on Reddit. If you're missing there, they pick someone else.
 
